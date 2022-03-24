@@ -131,3 +131,14 @@ Once everything is configured, you can fetch events from the CalDAV server by ru
 .
 [2022-03-23T00:05:22.273525+00:00] CLITOOLS.INFO: Checking Agenda - done [] []
 ```
+
+# Optionals fields
+
+- `prepend_block`: fill this key if you want to add static information at the top of the [App Home Page](https://api.slack.com/start/overview#app_home). It has to be a json formatted [Slack Block](https://api.slack.com/block-kit). You can make use of [the Slack block kit builder](https://app.slack.com/block-kit-builder/);
+- `prepend_block`: fill this key if you want to add static information at the bottom of the App Home Page;
+- `empty_agenda_block`: fill this key if you want to add static information that there is no event on the agenda;
+- `no_event_block`: fill this key if you want to add static information that no event match the filters;
+
+- `error_mail_from` and `error_mail_to` are used to send mail when errors occur;
+
+- `logger_level`, must be one of [these](https://github.com/Seldaek/monolog/blob/fb2c324c17941ffe805aa7c953895af96840d0c9/src/Monolog/Logger.php#L103);
