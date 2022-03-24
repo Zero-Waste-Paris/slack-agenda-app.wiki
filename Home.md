@@ -144,3 +144,14 @@ Once everything is configured, you can fetch events from the CalDAV server by ru
 
 
 - `logger_level`, must be one of [these](https://github.com/Seldaek/monolog/blob/fb2c324c17941ffe805aa7c953895af96840d0c9/src/Monolog/Logger.php#L103).
+
+The field `categories` may be used to replace a category name (in the event description), by an emoji. For example:
+
+```
+  "categories": [
+    {
+      "name": "Urgent",
+      "emoji": ":warning:"
+    }
+  ]
+```
