@@ -134,13 +134,21 @@ Once everything is configured, you can fetch events from the CalDAV server by ru
 
 # Optionals fields
 
-- `prepend_block`: fill this key if you want to add static information at the top of the [App Home Page](https://api.slack.com/start/overview#app_home). It has to be a json formatted [Slack Block](https://api.slack.com/block-kit). You can make use of [the Slack block kit builder](https://app.slack.com/block-kit-builder/);
+- `prepend_block`: fill this key if you want to add static information at the top of the [App Home Page](https://api.slack.com/start/overview#app_home). It has to be a json formatted [Slack Block](https://api.slack.com/block-kit). You can make use of [the Slack block kit builder](https://app.slack.com/block-kit-builder/);An example of Slack Block is:
+   ```
+    "prepend_block" : {
+	    "type": "section",
+	    "text": {
+	        "type": "mrkdwn",
+	        "text": "*I will be displayed at the top of the app page in bold !.*"
+	    }
+    }
 - `prepend_block`: fill this key if you want to add static information at the bottom of the App Home Page;
 - `empty_agenda_block`: fill this key if you want to add static information that there is no event on the agenda;
 - `no_event_block`: fill this key if you want to add static information that no event match the filters;
 
 
-- `error_mail_from` and `error_mail_to` are used to send mail when errors occur;
+- `error_mail_from` and `error_mail_to` are used to send mail when errors occur. See the [monolog PHP logger](https://github.com/Seldaek/monolog/blob/main/doc/02-handlers-formatters-processors.md);
 
 
 - `logger_level`, must be one of [these](https://github.com/Seldaek/monolog/blob/fb2c324c17941ffe805aa7c953895af96840d0c9/src/Monolog/Logger.php#L103).
