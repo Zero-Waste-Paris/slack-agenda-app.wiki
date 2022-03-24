@@ -139,6 +139,8 @@ Once everything is configured, you can fetch events from the CalDAV server by ru
 - `empty_agenda_block`: fill this key if you want to add static information that there is no event on the agenda;
 - `no_event_block`: fill this key if you want to add static information that no event match the filters;
 
+
 - `error_mail_from` and `error_mail_to` are used to send mail when errors occur;
 
-- `logger_level`, must be one of [these](https://github.com/Seldaek/monolog/blob/fb2c324c17941ffe805aa7c953895af96840d0c9/src/Monolog/Logger.php#L103);
+
+- `logger_level`, must be one of [these](https://github.com/Seldaek/monolog/blob/fb2c324c17941ffe805aa7c953895af96840d0c9/src/Monolog/Logger.php#L103).
