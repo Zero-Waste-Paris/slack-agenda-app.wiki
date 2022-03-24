@@ -77,7 +77,7 @@ If you use
 
 ## ... Back-end part
 
-Events will be stored on either à MySQL or SQLite back-end. For performance reasons, we recommend to use the MySQL one.
+Events will be stored on either a MySQL or SQLite back-end. For performance reasons, we recommend to use the MySQL one.
 
 ### MySQL
 Fill the `agenda` key of `config.json` like:
