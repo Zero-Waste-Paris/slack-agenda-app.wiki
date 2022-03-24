@@ -20,7 +20,7 @@ cat app-2022-03-22.log
 
 # Create your Slack App
 
-First, we recommend you to create a slack user to install your App. Indeed, the App will send reminders to your slack community through the user that have installed the App. It is better to have a dedicated user for that.
+First, we recommend you to create a slack user to install your App. Indeed, the App will send reminders to your slack community through the user that has installed the App. It is better to have a dedicated user for that.
 
 Login from this new user, go to https://api.slack.com/apps, click `Create New App` and select `From an app manifest`. Copy the content of the file `slack_app_manifest.yaml.sample` available [here](https://raw.githubusercontent.com/Zero-Waste-Paris/slack-agenda-app/main/slack_app_manifest.yaml.sample), and paste it on the form displayed on the slack interface. 
 Replace the endpoints:
