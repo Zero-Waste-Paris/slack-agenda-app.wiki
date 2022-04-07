@@ -24,4 +24,6 @@ you should have a PHP hosting with:
 
 # The Slack user
 
-TODO
+In a nutshell: use a dedicated Slack user to create the Slack app.
+
+TODO: give more context on this part
