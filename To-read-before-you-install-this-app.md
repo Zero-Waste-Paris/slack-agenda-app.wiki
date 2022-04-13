@@ -24,6 +24,7 @@ you should have a PHP hosting with:
 
 # The Slack user
 
-In a nutshell: use a dedicated Slack user to create the Slack app.
+We advise that you use a dedicated Slack account to create the bot on Slack, because it's the name of that user that will appear in the reminders.
+In our case we created a dedicated account called `Agenda bot`, and here is what the reminders look like:
+![Screenshot of a Slack reminder with the text '@Agenda bot asked to remind you "Rappel pour l'événement qui aura lieu dans 24h"'](https://user-images.githubusercontent.com/308601/163134909-e68a4418-0040-48ca-8a0d-0fdf28d0123a.png)
 
-TODO: give more context on this part
